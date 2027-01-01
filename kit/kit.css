@@ -35,3 +35,4 @@
 
 .kit-oculto { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .kit-captcha { min-height: 65px; margin-bottom: 16px; }
+.kit-dica { display: block; margin-top: 6px; font-size: .88rem; color: var(--texto-suave); }
