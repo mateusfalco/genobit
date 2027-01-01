@@ -1,5 +1,7 @@
 // Envia o cadastro do kit ao Brevo sem carregar o script deles (470 KB).
 // Mesmo protocolo do formulário oficial: POST em action?isAjax=1, resposta em JSON.
+// Usado em /kit/ e em /academy/turma/: a página de confirmação fica ao lado deste arquivo
+const CONFIRME = new URL('confirme.html', document.currentScript.src);
 const form = document.getElementById('cadastro');
 const botao = form.querySelector('button[type="submit"]');
 const aviso = document.getElementById('aviso');
@@ -53,7 +55,7 @@ form.addEventListener('submit', async (evento) => {
     });
     const resultado = await resposta.json();
     if (resultado.success) {
-      location.assign('confirme.html');
+      location.assign(CONFIRME);
       return;
     }
     const campos = Object.keys(resultado.errors || {});

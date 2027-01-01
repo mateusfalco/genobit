@@ -33,7 +33,7 @@
       <a href="../">Site da GENOBit</a>
       <a href="../academy/">Academy</a>
       <a href="../kit/">Kit gratuito</a>
-      <a href="../academy/#turma">Turma Fundadora</a>
+      <a href="../academy/turma/">Turma Fundadora</a>
     </nav>
   </div>
 </header>
@@ -56,6 +56,7 @@
       O cadastro vai para o formulário "Kit gratuito" do Brevo; o envio está em kit.js.
       Os atributos name são os do Brevo: se um campo mudar lá, mude aqui também.
       O aceite de novidades é opcional: só envie divulgação a quem tem NOVIDADES = sim.
+      TURMA = sim marca a lista de espera da Turma Fundadora (também em academy/turma/).
     -->
     <form class="cartao kit-form" id="cadastro" action="https://a890e0eb.sibforms.com/serve/MUIFAFJEuCGZAuUgz-OhCVRPFGU9vn-OZNlvmBO4qrXAy2Cxw4W0LpDejN0ndMZshC4FFBIfwuobZq22fl5CJS6yMGL7V7MkEbyTfl307562kz-D0dGD6yNd76MpR4z6S_URcqKBsHa8XkwKzUvyb0AX0u23NR4zmR1qoM88DrDJUK_3bmQITLJ92HubbypXBsYV1cvwXlkxXXxgZA==" method="post" aria-labelledby="form-titulo">
       <h2 id="form-titulo" class="sem-ponto">Receba o kit por e-mail</h2>
@@ -70,7 +71,7 @@
       <p class="kit-campo">
         <label for="whatsapp">WhatsApp <span>(com DDD)</span></label>
         <input id="whatsapp" name="CELULAR" type="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000" aria-describedby="whatsapp-nota" required>
-        <span class="kit-dica" id="whatsapp-nota">Só enviamos mensagens se você marcar a opção de novidades abaixo.</span>
+        <span class="kit-dica" id="whatsapp-nota">Só enviamos mensagens se você marcar uma das opções abaixo.</span>
       </p>
       <p class="kit-campo">
         <label for="objetivo">Qual seu principal objetivo hoje?</label>
@@ -85,6 +86,10 @@
       <p class="kit-aceite">
         <input id="novidades" name="NOVIDADES" type="checkbox" value="sim">
         <label for="novidades">Quero receber novidades sobre aulas e cursos da GENOBit por e-mail e WhatsApp, incluindo o convite para o grupo de futuros alunos. (opcional)</label>
+      </p>
+      <p class="kit-aceite">
+        <input id="turma" name="TURMA" type="checkbox" value="sim">
+        <label for="turma">Quero entrar na lista de espera da Turma Fundadora e receber datas e valor por e-mail e WhatsApp. (opcional)</label>
       </p>
       <!-- Armadilha para robôs, exigida pelo Brevo: deve ficar vazia -->
       <input class="kit-oculto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -107,15 +112,6 @@
       <article class="cartao"><h3>Análise de dados</h3><p>O relatório do mês é copiar, colar e torcer para nenhuma fórmula ter quebrado.</p></article>
       <article class="cartao"><h3>Primeiro portfólio</h3><p>Você já estudou bastante, mas ainda não tem um projeto apresentável no GitHub.</p></article>
     </div>
-  </div>
-</section>
-
-<section class="secao secao-escura" id="metodo">
-  <div class="container">
-    <p class="sobretitulo">O método</p>
-    <h2>Veja como funciona em 6 slides</h2>
-    <iframe class="kit-slides" src="metodo/" title="Apresentação: o método em 6 slides" loading="lazy" allowfullscreen></iframe>
-    <p class="kit-slides-link"><a class="botao botao-contorno-claro" href="metodo/">Abrir a apresentação</a></p>
   </div>
 </section>
 
@@ -144,5 +140,6 @@
   </div>
 </footer>
 
+<script src="../assets/rede.js" defer></script>
 </body>
 </html>

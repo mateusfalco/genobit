@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turma Fundadora: lista de espera · GENOBit Academy</title>
+<meta name="description" content="Entre na lista de espera do curso piloto: 4 encontros ao vivo para fazer um projeto de dados completo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turma Fundadora: lista de espera · GENOBit Academy">
+<meta property="og:description" content="Entre na lista de espera do curso piloto: 4 encontros ao vivo para fazer um projeto de dados completo.">
+<meta property="og:url" content="https://genobit.net/academy/turma/">
+<meta property="og:image" content="https://genobit.net/assets/og.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://genobit.net/academy/turma/">
+<link rel="icon" type="image/png" sizes="64x64" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../kit/kit.css">
+<script src="../../kit/kit.js" defer></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+
+<header class="topo">
+  <div class="container topo-linha">
+    <a href="../../" class="marca" aria-label="GENOBit, início"><span class="logo-texto"><span class="geno">GENO</span><span class="bit">Bit</span><span class="ponto"></span></span></a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+    <label for="menu-toggle" class="menu-botao" aria-hidden="true"><span></span></label>
+    <nav class="menu" aria-label="Academy">
+      <a href="../../">Site da GENOBit</a>
+      <a href="../../academy/">Academy</a>
+      <a href="../../kit/">Kit gratuito</a>
+      <a href="../../academy/turma/">Turma Fundadora</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero kit-hero">
+  <div class="container kit-grade">
+    <div>
+      <p class="sobretitulo">Turma Fundadora · Lista de espera</p>
+      <h1>Faça um projeto de dados completo, ao vivo</h1>
+      <p class="hero-texto">Curso piloto em 4 encontros, com gravações e repositório de código. Datas e valor saem primeiro para quem está na lista.</p>
+      <ul class="lista-marcada kit-lista">
+        <li><b>1. Setup profissional.</b></li>
+        <li><b>2. Dados reais bagunçados.</b></li>
+        <li><b>3. Gráficos para publicação.</b></li>
+        <li><b>4. Relatório automatizado.</b></li>
+      </ul>
+    </div>
+
+    <!-- Mesmo formulário do Brevo usado em /kit/; TURMA = sim marca a lista de espera -->
+    <form class="cartao kit-form" id="cadastro" action="https://a890e0eb.sibforms.com/serve/MUIFAFJEuCGZAuUgz-OhCVRPFGU9vn-OZNlvmBO4qrXAy2Cxw4W0LpDejN0ndMZshC4FFBIfwuobZq22fl5CJS6yMGL7V7MkEbyTfl307562kz-D0dGD6yNd76MpR4z6S_URcqKBsHa8XkwKzUvyb0AX0u23NR4zmR1qoM88DrDJUK_3bmQITLJ92HubbypXBsYV1cvwXlkxXXxgZA==" method="post" aria-labelledby="form-titulo">
+      <h2 id="form-titulo" class="sem-ponto">Entre na lista de espera</h2>
+      <p class="kit-campo">
+        <label for="nome">Nome</label>
+        <input id="nome" name="NOME" type="text" autocomplete="given-name" maxlength="80" required>
+      </p>
+      <p class="kit-campo">
+        <label for="email">E-mail</label>
+        <input id="email" name="EMAIL" type="email" autocomplete="email" maxlength="254" required>
+      </p>
+      <p class="kit-campo">
+        <label for="whatsapp">WhatsApp <span>(com DDD)</span></label>
+        <input id="whatsapp" name="CELULAR" type="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000" aria-describedby="whatsapp-nota" required>
+        <span class="kit-dica" id="whatsapp-nota">Usamos para avisar datas e valor da turma.</span>
+      </p>
+      <p class="kit-campo">
+        <label for="objetivo">Qual seu principal objetivo hoje?</label>
+        <select id="objetivo" name="OBJETIVO" required>
+          <option value="">Selecione</option>
+          <option value="bioinformatica">Bioinformática e dados biológicos</option>
+          <option value="dados">Análise e Ciência de Dados</option>
+          <option value="programacao">Programação, Linux e Automação</option>
+          <option value="carreira">Transição de carreira / Portfólio</option>
+        </select>
+      </p>
+      <p class="kit-aceite">
+        <input id="novidades" name="NOVIDADES" type="checkbox" value="sim">
+        <label for="novidades">Quero receber novidades sobre aulas e cursos da GENOBit por e-mail e WhatsApp, incluindo o convite para o grupo de futuros alunos. (opcional)</label>
+      </p>
+      <input type="hidden" name="TURMA" value="sim">
+      <!-- Armadilha para robôs, exigida pelo Brevo: deve ficar vazia -->
+      <input class="kit-oculto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="en">
+      <div class="cf-turnstile kit-captcha" data-sitekey="0x4AAAAAAHMzd8mUIQDs6g1Z" data-language="pt-BR" data-size="flexible"></div>
+      <p class="kit-aviso" id="aviso" role="alert" hidden></p>
+      <noscript><p class="kit-aviso">Ative o JavaScript para se cadastrar ou escreva para academy@genobit.net.</p></noscript>
+      <button type="submit" class="botao">Entrar na lista de espera</button>
+      <p class="kit-nota">Entrar na lista não gera compromisso de compra, e você também recebe o <a href="../../kit/">kit gratuito</a>. Você pode sair quando quiser. <a href="../../privacidade.html#kit">Política de Privacidade</a></p>
+    </form>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <p class="sobretitulo">Para quem é</p>
+    <h2 class="sem-ponto">Você se reconhece aqui?</h2>
+    <div class="cartoes tres">
+      <article class="cartao"><h3>Pós-graduação e pesquisa</h3><p>O revisor pediu para mudar um filtro, e você precisa refazer todas as figuras à mão.</p></article>
+      <article class="cartao"><h3>Análise de dados</h3><p>O relatório do mês é copiar, colar e torcer para nenhuma fórmula ter quebrado.</p></article>
+      <article class="cartao"><h3>Primeiro portfólio</h3><p>Você já estudou bastante, mas ainda não tem um projeto apresentável no GitHub.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-clara">
+  <div class="container">
+    <p class="sobretitulo">Quem preparou</p>
+    <div class="fundador">
+      <img class="avatar" src="../../assets/mateus.jpg" alt="Foto de Mateus Falco" width="120" height="120">
+      <div>
+        <h3>Mateus Falco, PhD</h3>
+        <p class="cargo">Fundador da GENOBit · Nextflow Ambassador</p>
+        <p>Bioinformata, doutor em Ciências Farmacêuticas e MBA em Data Science &amp; Analytics (USP/Esalq). Foi professor universitário e ministra cursos práticos de análise reprodutível.</p>
+        <a class="link-seta" href="https://mateusfalco.github.io/">Conheça o trabalho</a>
+      </div>
+    </div>
+    <p class="centro kit-final"><a class="botao" href="#cadastro">Entrar na lista de espera</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-legal kit-rodape">
+    <p>GENOBit - Soluções em Dados Biológicos · CNPJ 64.365.120/0001-75</p>
+    <p><a href="../../privacidade.html#kit">Política de Privacidade</a> · <a href="mailto:academy@genobit.net">academy@genobit.net</a></p>
+  </div>
+</footer>
+
+<script src="../../assets/rede.js" defer></script>
+</body>
+</html>

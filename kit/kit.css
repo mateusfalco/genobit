@@ -23,11 +23,6 @@
 @media (max-width: 960px) { .kit-grade { grid-template-columns: 1fr; gap: 36px; } }
 @media (max-width: 640px) { .kit-grade h1 { font-size: 1.85rem; } }
 
-/* Apresentação (Reveal.js). No celular fica só o link, que abre em tela cheia. */
-.kit-slides { display: block; width: 100%; aspect-ratio: 16 / 10; border: 0; border-radius: var(--raio); background: #F4F6F9; margin-top: 32px; box-shadow: 0 0 0 1px #16336E; }
-.kit-slides-link { margin: 24px 0 0; }
-@media (max-width: 640px) { .kit-slides { display: none; } }
-
 /* Academy: cartões com as ações alinhadas embaixo */
 .academy-cartao { display: flex; flex-direction: column; scroll-margin-top: 90px; }
 .academy-cartao .academy-acoes { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
