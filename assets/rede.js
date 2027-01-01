@@ -102,6 +102,13 @@
   }
   document.addEventListener('visibilitychange', retomar);
   var tempo;
-  window.addEventListener('resize', function () { clearTimeout(tempo); tempo = setTimeout(function () { criar(); desenhar((performance.now() - inicio) / 1000); }, 150); });
+  function refazer() {
+    if (hero.clientWidth === L && hero.clientHeight === A) return;
+    clearTimeout(tempo);
+    tempo = setTimeout(function () { criar(); desenhar((performance.now() - inicio) / 1000); }, 150);
+  }
+  window.addEventListener('resize', refazer);
+  // O topo também muda de altura sem a janela mudar: fontes que carregam, avisos do formulário
+  if ('ResizeObserver' in window) new ResizeObserver(refazer).observe(hero);
   retomar();
 })();
