@@ -39,6 +39,8 @@ form.addEventListener('submit', async (evento) => {
     return;
   }
   dados.set('CELULAR', celular);
+  // TURMA é obrigatório no formulário do Brevo: caixa desmarcada precisa ir como "nao"
+  if (!dados.has('TURMA')) dados.set('TURMA', 'nao');
 
   if (!dados.get('cf-turnstile-response')) {
     avisar('Aguarde a verificação de segurança terminar e tente de novo.');
