@@ -27,6 +27,14 @@
 <header class="topo">
   <div class="container topo-linha">
     <a href="../" class="marca" aria-label="GENOBit, início"><span class="logo-texto"><span class="geno">GENO</span><span class="bit">Bit</span><span class="ponto"></span></span></a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+    <label for="menu-toggle" class="menu-botao" aria-hidden="true"><span></span></label>
+    <nav class="menu" aria-label="Academy">
+      <a href="../">Site da GENOBit</a>
+      <a href="../academy/">Academy</a>
+      <a href="../kit/">Kit gratuito</a>
+      <a href="../academy/#turma">Turma Fundadora</a>
+    </nav>
   </div>
 </header>
 
@@ -50,8 +58,8 @@
       1. No Brevo, crie o formulário, abra a opção de incorporar em HTML e copie a URL do action para action="".
       2. Troque os atributos name="" dos campos pelos que aparecem no código do Brevo
          e copie também os campos ocultos (type="hidden") desse código.
-      3. Configure no Brevo o redirecionamento para https://genobit.net/kit/obrigado.html
-         e o envio automático do e-mail com o kit.
+      3. Configure no Brevo os redirecionamentos: após o envio, https://genobit.net/kit/confirme.html;
+         após a confirmação do e-mail, https://genobit.net/kit/obrigado.html. O kit vai no e-mail final de confirmação.
       4. Apague o atributo disabled do botão e o parágrafo .kit-aviso.
       5. Apague a meta robots noindex no topo desta página.
       O consentimento de novidades é opcional: só envie divulgação a quem marcou a caixa.

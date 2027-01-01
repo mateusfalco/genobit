@@ -27,3 +27,8 @@
 .kit-slides { display: block; width: 100%; aspect-ratio: 16 / 10; border: 0; border-radius: var(--raio); background: #F4F6F9; margin-top: 32px; box-shadow: 0 0 0 1px #16336E; }
 .kit-slides-link { margin: 24px 0 0; }
 @media (max-width: 640px) { .kit-slides { display: none; } }
+
+/* Academy: cartões com as ações alinhadas embaixo */
+.academy-cartao { display: flex; flex-direction: column; scroll-margin-top: 90px; }
+.academy-cartao .academy-acoes { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
+.academy-cartao .sobretitulo { color: var(--ciano-escuro); margin-bottom: 12px; }
