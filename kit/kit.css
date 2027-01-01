@@ -1,0 +1,24 @@
+/* Páginas do kit: complementa ../assets/style.css */
+.kit-hero { padding: 64px 0 80px; }
+.kit-obrigado { padding: 80px 0; }
+.kit-grade { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; }
+.kit-grade h1 { font-size: clamp(2rem, 4vw, 3rem); }
+.kit-lista { margin-top: 28px; }
+.kit-form { box-shadow: 0 18px 40px rgba(10,25,49,.1); scroll-margin-top: 90px; }
+.kit-form h2 { font-size: 1.5rem; max-width: none; }
+.kit-campo label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+.kit-campo label span { font-weight: 400; font-size: .88rem; color: var(--texto-suave); }
+.kit-form .kit-campo, .kit-form .kit-aceite, .kit-form .kit-aviso { margin-bottom: 16px; }
+.kit-campo input, .kit-campo select { width: 100%; padding: 12px 14px; font: inherit; color: var(--texto); background: #fff; border: 1px solid #7A8699; border-radius: 10px; }
+.kit-form :focus-visible { outline: 3px solid var(--ciano); outline-offset: 2px; }
+.kit-aceite { display: flex; gap: 10px; align-items: flex-start; font-size: .95rem; }
+.kit-aceite input { flex: none; width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--ciano-escuro); }
+.kit-aviso { padding: 10px 14px; background: #FFF1E6; border-radius: 10px; }
+.cartao .kit-aviso { color: var(--laranja-texto); font-weight: 600; }
+.kit-form .botao { width: 100%; font-family: inherit; font-size: 1.05rem; cursor: pointer; }
+.kit-form .botao:disabled { background: #D5DAE1; border-color: #D5DAE1; color: var(--texto-suave); cursor: not-allowed; transform: none; }
+.kit-form .kit-nota { margin-top: 14px; font-size: .85rem; }
+.kit-final { margin-top: 36px; }
+.kit-rodape { padding-top: 0; }
+@media (max-width: 960px) { .kit-grade { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 640px) { .kit-grade h1 { font-size: 1.85rem; } }

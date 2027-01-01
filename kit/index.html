@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit gratuito: projeto de dados reprodutível · GENOBit</title>
+<meta name="description" content="Guia de setup, template no GitHub e vídeo curto para organizar seu próximo projeto de dados.">
+<!-- Remover de kit/index.html quando o cadastro abrir -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kit gratuito: projeto de dados reprodutível · GENOBit">
+<meta property="og:description" content="Guia de setup, template no GitHub e vídeo curto para organizar seu próximo projeto de dados.">
+<meta property="og:url" content="https://genobit.net/kit/">
+<meta property="og:image" content="https://genobit.net/assets/og.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://genobit.net/kit/">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Poppins:wght@700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="kit.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="container topo-linha">
+    <a href="../" class="marca" aria-label="GENOBit, início"><span class="logo-texto"><span class="geno">GENO</span><span class="bit">Bit</span><span class="ponto"></span></span></a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero kit-hero">
+  <div class="container kit-grade">
+    <div>
+      <p class="sobretitulo">Kit gratuito · Dados e código</p>
+      <h1>Seu próximo projeto de dados, organizado desde a primeira pasta</h1>
+      <p class="hero-texto">Chega de <i>analise_final_v3_agora_vai</i>. Receba um guia de setup, um template pronto e um vídeo curto para sair da planilha bagunçada e chegar a um relatório que você gera de novo com um comando.</p>
+      <ul class="lista-marcada kit-lista">
+        <li><b>Guia de setup.</b> Pastas, Git e ambiente limpo, passo a passo.</li>
+        <li><b>Template no GitHub.</b> Clone e use no seu primeiro projeto.</li>
+        <li><b>Vídeo de 10 a 15 minutos.</b> O fluxo completo, do zero ao relatório.</li>
+      </ul>
+    </div>
+
+    <!--
+      COMO ABRIR O CADASTRO
+      1. No provedor de e-mail (Brevo ou MailerLite), crie o formulário e copie a URL de envio para action="".
+      2. Troque os atributos name="" dos campos pelos nomes que o provedor usa.
+      3. Configure no provedor o redirecionamento para https://genobit.net/kit/obrigado.html
+         e o envio automático do e-mail com o kit.
+      4. Apague o atributo disabled do botão e o parágrafo .kit-aviso.
+      5. Apague a meta robots noindex no topo desta página.
+      O consentimento de novidades é opcional: só envie divulgação a quem marcou a caixa.
+    -->
+    <form class="cartao kit-form" id="cadastro" action="" method="post" aria-labelledby="form-titulo">
+      <h2 id="form-titulo" class="sem-ponto">Receba o kit por e-mail</h2>
+      <p class="kit-campo">
+        <label for="nome">Nome</label>
+        <input id="nome" name="NOME" type="text" autocomplete="given-name" maxlength="80" required>
+      </p>
+      <p class="kit-campo">
+        <label for="email">E-mail</label>
+        <input id="email" name="EMAIL" type="email" autocomplete="email" maxlength="254" required>
+      </p>
+      <p class="kit-campo">
+        <label for="whatsapp">WhatsApp <span>(opcional, só para avisos de aulas abertas)</span></label>
+        <input id="whatsapp" name="WHATSAPP" type="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000">
+      </p>
+      <p class="kit-campo">
+        <label for="objetivo">Qual seu principal objetivo hoje?</label>
+        <select id="objetivo" name="OBJETIVO" required>
+          <option value="">Selecione</option>
+          <option value="bioinformatica">Bioinformática e dados biológicos</option>
+          <option value="dados">Análise e Ciência de Dados</option>
+          <option value="programacao">Programação, Linux e Automação</option>
+          <option value="carreira">Transição de carreira / Portfólio</option>
+        </select>
+      </p>
+      <p class="kit-aceite">
+        <input id="novidades" name="NOVIDADES" type="checkbox" value="sim">
+        <label for="novidades">Quero receber também novidades sobre aulas e cursos da GENOBit. (opcional)</label>
+      </p>
+      <p class="kit-aviso" id="aviso">O cadastro abre em breve.</p>
+      <button type="submit" class="botao" disabled aria-describedby="aviso">Quero o kit gratuito</button>
+      <p class="kit-nota">Usamos seus dados para enviar o kit e entender que temas interessam. Você pode sair quando quiser. <a href="../privacidade.html#kit">Política de Privacidade</a></p>
+    </form>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="container">
+    <p class="sobretitulo">Para quem é</p>
+    <h2 class="sem-ponto">Você se reconhece aqui?</h2>
+    <div class="cartoes tres">
+      <article class="cartao"><h3>Pós-graduação e pesquisa</h3><p>O revisor pediu para mudar um filtro, e você precisa refazer todas as figuras à mão.</p></article>
+      <article class="cartao"><h3>Análise de dados</h3><p>O relatório do mês é copiar, colar e torcer para nenhuma fórmula ter quebrado.</p></article>
+      <article class="cartao"><h3>Primeiro portfólio</h3><p>Você já estudou bastante, mas ainda não tem um projeto apresentável no GitHub.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-clara">
+  <div class="container">
+    <p class="sobretitulo">Quem preparou</p>
+    <div class="fundador">
+      <img class="avatar" src="../assets/mateus.jpg" alt="Foto de Mateus Falco" width="120" height="120">
+      <div>
+        <h3>Mateus Falco, PhD</h3>
+        <p class="cargo">Fundador da GENOBit · Nextflow Ambassador</p>
+        <p>Bioinformata, doutor em Ciências Farmacêuticas e MBA em Data Science &amp; Analytics (USP/Esalq). Foi professor universitário e ministra cursos práticos de análise reprodutível.</p>
+        <a class="link-seta" href="https://mateusfalco.github.io/">Conheça o trabalho</a>
+      </div>
+    </div>
+    <p class="centro kit-final"><a class="botao" href="#cadastro">Ir para o cadastro</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-legal kit-rodape">
+    <p>GENOBit - Soluções em Dados Biológicos · CNPJ 64.365.120/0001-75</p>
+    <p><a href="../privacidade.html#kit">Política de Privacidade</a> · <a href="mailto:contato@genobit.net">contato@genobit.net</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
