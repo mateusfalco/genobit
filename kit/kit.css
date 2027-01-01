@@ -32,3 +32,6 @@
 .academy-cartao { display: flex; flex-direction: column; scroll-margin-top: 90px; }
 .academy-cartao .academy-acoes { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
 .academy-cartao .sobretitulo { color: var(--ciano-escuro); margin-bottom: 12px; }
+
+.kit-oculto { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.kit-captcha { min-height: 65px; margin-bottom: 16px; }
