@@ -15,11 +15,29 @@ function liberar() {
   botao.textContent = rotulo;
 }
 
+// Número brasileiro com DDD vira +55…; número de outro país precisa começar com +
+function normalizarCelular(texto) {
+  const digitos = texto.replace(/\D/g, '');
+  if (texto.trim().startsWith('+') && !digitos.startsWith('55')) {
+    return /^[1-9]\d{7,14}$/.test(digitos) ? `+${digitos}` : null;
+  }
+  const local = digitos.replace(/^0/, '').replace(/^55(?=\d{11}$)/, '');
+  return /^[1-9][1-9]9\d{8}$/.test(local) ? `+55${local}` : null;
+}
+
 form.addEventListener('submit', async (evento) => {
   evento.preventDefault();
   avisar('');
 
   const dados = new FormData(form);
+  const celular = normalizarCelular(dados.get('CELULAR'));
+  if (!celular) {
+    avisar('Confira o WhatsApp: use DDD e número, como (11) 91234-5678. Fora do Brasil, comece com + e o código do país.');
+    form.elements.CELULAR.focus();
+    return;
+  }
+  dados.set('CELULAR', celular);
+
   if (!dados.get('cf-turnstile-response')) {
     avisar('Aguarde a verificação de segurança terminar e tente de novo.');
     return;

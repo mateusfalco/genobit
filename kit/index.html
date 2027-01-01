@@ -68,8 +68,9 @@
         <input id="email" name="EMAIL" type="email" autocomplete="email" maxlength="254" required>
       </p>
       <p class="kit-campo">
-        <label for="whatsapp">WhatsApp <span>(opcional, só para avisos de aulas abertas)</span></label>
-        <input id="whatsapp" name="CELULAR" type="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000">
+        <label for="whatsapp">WhatsApp <span>(com DDD)</span></label>
+        <input id="whatsapp" name="CELULAR" type="tel" autocomplete="tel" maxlength="20" placeholder="(00) 00000-0000" aria-describedby="whatsapp-nota" required>
+        <span class="kit-dica" id="whatsapp-nota">Só enviamos mensagens se você marcar a opção de novidades abaixo.</span>
       </p>
       <p class="kit-campo">
         <label for="objetivo">Qual seu principal objetivo hoje?</label>
@@ -83,7 +84,7 @@
       </p>
       <p class="kit-aceite">
         <input id="novidades" name="NOVIDADES" type="checkbox" value="sim">
-        <label for="novidades">Quero receber também novidades sobre aulas e cursos da GENOBit. (opcional)</label>
+        <label for="novidades">Quero receber novidades sobre aulas e cursos da GENOBit por e-mail e WhatsApp, incluindo o convite para o grupo de futuros alunos. (opcional)</label>
       </p>
       <!-- Armadilha para robôs, exigida pelo Brevo: deve ficar vazia -->
       <input class="kit-oculto" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
